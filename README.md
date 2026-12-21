@@ -1,7 +1,11 @@
 This Project is created for AIUB c# final term project.
 to run this project .. git clone (repo_link)
 then go to your repository on your machine. Then open petCare.slnx with your visual studio as a project
-then run this project . before this you need to create a database in MSSQL . The database ER query is bellow
+then run this project .
+
+project demo video Youtube:  https://youtu.be/fq5lUiFeUzY?si=KsuMuxkcNfsZVi7j
+
+before this you need to create a database in MSSQL . The database ER query is bellow
 /////////////////////////////////////////////////////////////////////////////////////////////////////////
 IF DB_ID('PawCareDB') IS NULL
 BEGIN
