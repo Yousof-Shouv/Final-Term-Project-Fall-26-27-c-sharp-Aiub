@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{0ECE796D-D7E9-43D0-A970-DEE858735296}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>petCare</RootNamespace>
+    <AssemblyName>petCare</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="forms\admin\AdminDaashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\admin\AdminDaashboard.Designer.cs">
+      <DependentUpon>AdminDaashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\groomer\GromerDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\groomer\GromerDashboard.Designer.cs">
+      <DependentUpon>GromerDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\LoginForm.Designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\rec\GenerateBills.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\rec\GenerateBills.Designer.cs">
+      <DependentUpon>GenerateBills.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\rec\ManageAppointment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\rec\ManageAppointment.Designer.cs">
+      <DependentUpon>ManageAppointment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\rec\ProcessPayment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\rec\ProcessPayment.Designer.cs">
+      <DependentUpon>ProcessPayment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\rec\recDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\rec\recDashboard.Designer.cs">
+      <DependentUpon>recDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\vet\VetDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\vet\VetDashboard.Designer.cs">
+      <DependentUpon>VetDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="forms\LoginForm.resx">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\rec\GenerateBills.resx">
+      <DependentUpon>GenerateBills.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\rec\ManageAppointment.resx">
+      <DependentUpon>ManageAppointment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\rec\ProcessPayment.resx">
+      <DependentUpon>ProcessPayment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\rec\recDashboard.resx">
+      <DependentUpon>recDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <None Include="Resources\Media %283%291.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
