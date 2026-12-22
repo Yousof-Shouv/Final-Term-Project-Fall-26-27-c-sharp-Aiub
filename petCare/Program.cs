@@ -11,7 +11,7 @@ namespace petCare
     internal static class Program
     {
         public const string ConnStr =
-            @"Your_connection_string_from-MSSQL;";
+           "Plese enter your connection string here";
 
         public static string CurrentUsername;
         public static string CurrentRole;

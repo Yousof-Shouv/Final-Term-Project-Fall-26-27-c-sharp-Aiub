@@ -52,6 +52,24 @@
     <Compile Include="forms\admin\AdminDaashboard.Designer.cs">
       <DependentUpon>AdminDaashboard.cs</DependentUpon>
     </Compile>
+    <Compile Include="forms\admin\managePets.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\admin\managePets.Designer.cs">
+      <DependentUpon>managePets.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\admin\manageUsers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\admin\manageUsers.Designer.cs">
+      <DependentUpon>manageUsers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\admin\View Reports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\admin\View Reports.Designer.cs">
+      <DependentUpon>View Reports.cs</DependentUpon>
+    </Compile>
     <Compile Include="forms\groomer\GromerDashboard.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -96,6 +114,18 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="forms\admin\AdminDaashboard.resx">
+      <DependentUpon>AdminDaashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\admin\managePets.resx">
+      <DependentUpon>managePets.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\admin\manageUsers.resx">
+      <DependentUpon>manageUsers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\admin\View Reports.resx">
+      <DependentUpon>View Reports.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="forms\LoginForm.resx">
       <DependentUpon>LoginForm.cs</DependentUpon>
     </EmbeddedResource>
