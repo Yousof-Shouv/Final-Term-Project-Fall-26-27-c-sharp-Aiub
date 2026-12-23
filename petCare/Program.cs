@@ -11,7 +11,7 @@ namespace petCare
     internal static class Program
     {
         public const string ConnStr =
-           "Plese enter your connection string here";
+            "Pleae enter your connectionn string here";
 
         public static string CurrentUsername;
         public static string CurrentRole;
