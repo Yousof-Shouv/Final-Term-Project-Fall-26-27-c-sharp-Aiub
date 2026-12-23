@@ -141,6 +141,9 @@
     <EmbeddedResource Include="forms\rec\recDashboard.resx">
       <DependentUpon>recDashboard.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="forms\vet\VetDashboard.resx">
+      <DependentUpon>VetDashboard.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
